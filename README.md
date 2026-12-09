@@ -19,4 +19,4 @@ I build hands-on computing courses. Students start every lab from a repository o
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/christian-will-pinto-960285118/)
+[LinkedIn](https://www.linkedin.com/in/christianwillpinto/)
